@@ -119,7 +119,7 @@ Esta opción carga el plugin desde GitHub Pages. Solo necesitas configurarlo una
 
 ```javascript
 var s = document.createElement('script');
-s.src = 'https://camiloluvino.github.io/discourseGraphToolkit/discourse-graph-toolkit.js';
+s.src = 'https://camiloluvino.github.io/roam-discourse-graph-toolkit/discourse-graph-toolkit.js';
 s.type = 'text/javascript';
 document.head.appendChild(s);
 ```

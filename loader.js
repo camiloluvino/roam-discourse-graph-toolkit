@@ -6,7 +6,7 @@
  */
 var s = document.createElement('script');
 // Cache-busting: agrega timestamp para evitar caché
-s.src = 'https://camiloluvino.github.io/discourseGraphToolkit/discourse-graph-toolkit.js?v=' + Date.now();
+s.src = 'https://camiloluvino.github.io/roam-discourse-graph-toolkit/discourse-graph-toolkit.js?v=' + Date.now();
 s.type = 'text/javascript';
 s.onload = function () {
     console.log('[Discourse Graph Toolkit] Loaded from GitHub Pages');
