@@ -108,31 +108,6 @@ Permite restaurar copias de seguridad o importar grafos exportados por el propio
 
 ## Instalación
 
-### Opción A: Instalación con Actualizaciones Automáticas (Recomendado)
-
-Esta opción carga el plugin desde GitHub Pages. Solo necesitas configurarlo una vez por grafo y recibirás actualizaciones automáticamente.
-
-1. Crea una página en Roam Research (ej. `[[roam/js/discourse-toolkit]]`).
-2. Crea un bloque hijo con `{{[[roam/js]]}}`.
-3. Dentro, crea un bloque de código JavaScript.
-4. Pega el siguiente código:
-
-```javascript
-var s = document.createElement('script');
-s.src = 'https://camiloluvino.github.io/roam-discourse-graph-toolkit/discourse-graph-toolkit.js';
-s.type = 'text/javascript';
-document.head.appendChild(s);
-```
-
-5. Confirma con "Yes, I know what I'm doing".
-6. Recarga Roam.
-
-> **Nota:** Cada vez que actualice el plugin en GitHub, todos tus grafos recibirán la nueva versión automáticamente al recargar Roam.
-
-### Opción B: Instalación Manual
-
-Si prefieres tener control total sobre la versión del plugin:
-
 1. Crea una página en Roam Research (ej. `[[roam/js/discourse-toolkit]]`).
 2. Crea un bloque hijo con `{{[[roam/js]]}}`.
 3. Dentro, crea un bloque de código JavaScript.
@@ -171,7 +146,7 @@ Si prefieres tener control total sobre la versión del plugin:
 ## Estructura del Proyecto
 
 ```
-discourseGraphToolkit/
+roam-discourse-graph-toolkit/
 ├── src/
 │   ├── config.js              # Configuración y constantes
 │   ├── state.js               # Gestión de almacenamiento
