@@ -1,0 +1,28 @@
+name: Sync plugin to Roam graphs
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'discourse-graph-toolkit.js'
+  workflow_dispatch:
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Sync discourse-graph-toolkit.js to Roam graphs
+        env:
+          ROAM_CLOUD_TOKENS: ${{ secrets.ROAM_CLOUD_TOKENS }}
+        run: python scripts/sync_roam.py --page "roam/js/discourseGraphToolkit" --file "discourse-graph-toolkit.js"
